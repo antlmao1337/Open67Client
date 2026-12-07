@@ -6,6 +6,9 @@
   "authors": [
     "antlmao1337"
   ],
+  "contributors": [
+    "Claude"
+  ],
   "description": "Open67Client by antlmao1337.",
   "environment": "client",
   "icon": "assets/sixtyseven/icon.png",
