@@ -86,3 +86,6 @@ The remapped output JAR is written to `build/libs/67client-3.0.0.jar`.
 1. Create a Minecraft `1.21.11` Fabric profile (`Fabric Loader >=0.17.3`, Java `21+`).
 2. Place `build/libs/67client-3.0.0.jar` and `fabric-api-0.141.7+1.21.11.jar` in the profile's `mods/` folder.
 3. Launch Minecraft and press **Right Shift** (`key.sixtyseven_loader.menu`) to open the menu.
+
+## Credits
+Fully recovered by Gemini 4 Neon, Jar supplied and Auth stripped by [Dexter on Trillium Solutions](https://trillium.solutions/p/67-client-3)
