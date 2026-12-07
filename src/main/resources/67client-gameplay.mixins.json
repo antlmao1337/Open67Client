@@ -1,0 +1,1 @@
+{"required":true,"package":"com.sixtyseven.legacy.mixin","compatibilityLevel":"JAVA_21","client":["CameraMixin","InputMixin","EntityMixin","GameRendererMixin","InGameHudMixin","ClientPlayerEntityMixin","MinecraftClientMixin","LivingEntityMixin"],"injectors":{"defaultRequire":1}}

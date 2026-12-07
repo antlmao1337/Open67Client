@@ -1,0 +1,110 @@
+package com.sixtyseven.emotes;
+
+import java.util.List;
+import net.minecraft.client.gui.ScreenRect;
+import net.minecraft.client.gui.render.state.special.SpecialGuiElementRenderState;
+import net.minecraft.util.Identifier;
+import org.jspecify.annotations.Nullable;
+
+abstract class EmotesHelper implements SpecialGuiElementRenderState {
+   final Identifier skin;
+   final boolean slim;
+   final List<EmotesHelper.EmoteData> dancers;
+   private final int k;
+   private final int l;
+   private final int X;
+   private final int a;
+   private final @Nullable ScreenRect B;
+   private final @Nullable ScreenRect b;
+
+   EmotesHelper(
+      Identifier var1,
+      boolean var2,
+      List<EmotesHelper.EmoteData> var3,
+      int var4,
+      int var5,
+      int var6,
+      int var7,
+      @Nullable ScreenRect var8
+   ) {
+      this.skin = var1;
+      this.slim = var2;
+      this.dancers = var3;
+      this.k = var4;
+      this.l = var5;
+      this.X = var6;
+      this.a = var7;
+      this.B = var8;
+      this.b = SpecialGuiElementRenderState.createBounds(var4, var5, var6, var7, var8);
+   }
+
+   @Override
+   public int x1() {
+      return this.k;
+   }
+
+   @Override
+   public int y1() {
+      return this.l;
+   }
+
+   @Override
+   public int x2() {
+      return this.X;
+   }
+
+   @Override
+   public int y2() {
+      return this.a;
+   }
+
+   @Override
+   public float scale() {
+      return 1.0F;
+   }
+
+   @Override
+   public @Nullable ScreenRect scissorArea() {
+      return this.B;
+   }
+
+   @Override
+   public @Nullable ScreenRect bounds() {
+      return this.b;
+   }
+
+   record EmoteData(
+      EmoteType emote, float seconds, float mix, float x, float y, float block, float yaw, float front, int tint
+   ) {
+   }
+
+   static final class NestedLA extends EmotesHelper {
+      NestedLA(
+         Identifier var1,
+         boolean var2,
+         List<EmotesHelper.EmoteData> var3,
+         int var4,
+         int var5,
+         int var6,
+         int var7,
+         @Nullable ScreenRect var8
+      ) {
+         super(var1, var2, var3, var4, var5, var6, var7, var8);
+      }
+   }
+
+   static final class NestedLB extends EmotesHelper {
+      NestedLB(
+         Identifier var1,
+         boolean var2,
+         List<EmotesHelper.EmoteData> var3,
+         int var4,
+         int var5,
+         int var6,
+         int var7,
+         @Nullable ScreenRect var8
+      ) {
+         super(var1, var2, var3, var4, var5, var6, var7, var8);
+      }
+   }
+}

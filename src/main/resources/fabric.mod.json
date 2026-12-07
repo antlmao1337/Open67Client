@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "sixtyseven_loader",
+  "version": "1.0.0-pilot.1",
+  "name": "Open67Client",
+  "authors": [
+    "antlmao1337"
+  ],
+  "description": "Open67Client by antlmao1337.",
+  "environment": "client",
+  "icon": "assets/sixtyseven/icon.png",
+  "license": "GPL-3.0-only",
+  "entrypoints": {
+    "preLaunch": [
+      "com.sixtyseven.loader.runtime.PreLaunchBootstrap"
+    ],
+    "client": [
+      "com.sixtyseven.loader.runtime.SixtySevenClientMod"
+    ]
+  },
+  "mixins": [
+    "67client-loader.mixins.json",
+    "67client-cosmetics.mixins.json",
+    "67client-gameplay.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "breaks": {
+    "sixtyseven": "*",
+    "gamble-rigger": "*"
+  }
+}

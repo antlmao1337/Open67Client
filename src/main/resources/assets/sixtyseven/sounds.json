@@ -1,0 +1,1097 @@
+{
+  "alert.alarm": {
+    "sounds": [
+      {
+        "name": "sixtyseven:alert/alarm",
+        "stream": false
+      }
+    ]
+  },
+  "alert.klaxon": {
+    "sounds": [
+      {
+        "name": "sixtyseven:alert/klaxon",
+        "stream": false
+      }
+    ]
+  },
+  "alert.chime": {
+    "sounds": [
+      {
+        "name": "sixtyseven:alert/chime",
+        "stream": false
+      }
+    ]
+  },
+  "ui.click": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/click",
+        "stream": false
+      }
+    ]
+  },
+  "ui.close": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/close",
+        "stream": false
+      }
+    ]
+  },
+  "ui.collapse": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/collapse",
+        "stream": false
+      }
+    ]
+  },
+  "ui.drop": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/drop",
+        "stream": false
+      }
+    ]
+  },
+  "ui.error": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/error",
+        "stream": false
+      }
+    ]
+  },
+  "ui.expand": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/expand",
+        "stream": false
+      }
+    ]
+  },
+  "ui.hover": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/hover",
+        "stream": false
+      }
+    ]
+  },
+  "ui.link": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/link",
+        "stream": false
+      }
+    ]
+  },
+  "ui.merge": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/merge",
+        "stream": false
+      }
+    ]
+  },
+  "ui.notify": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/notify",
+        "stream": false
+      }
+    ]
+  },
+  "ui.open": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/open",
+        "stream": false
+      }
+    ]
+  },
+  "ui.pickup": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/pickup",
+        "stream": false
+      }
+    ]
+  },
+  "ui.slider": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/slider",
+        "stream": false
+      }
+    ]
+  },
+  "ui.snap": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/snap",
+        "stream": false
+      }
+    ]
+  },
+  "ui.split": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/split",
+        "stream": false
+      }
+    ]
+  },
+  "ui.success": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/success",
+        "stream": false
+      }
+    ]
+  },
+  "ui.tab": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/tab",
+        "stream": false
+      }
+    ]
+  },
+  "ui.toggle_off": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/toggle_off",
+        "stream": false
+      }
+    ]
+  },
+  "ui.toggle_on": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/toggle_on",
+        "stream": false
+      }
+    ]
+  },
+  "ui.type": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/type",
+        "stream": false
+      }
+    ]
+  },
+  "ui.wheel": {
+    "sounds": [
+      {
+        "name": "sixtyseven:ui/wheel",
+        "stream": false
+      }
+    ]
+  },
+  "creamy_keys.mouse_left": {
+    "sounds": [
+      "sixtyseven:creamy_keys/mouse_left_1",
+      "sixtyseven:creamy_keys/mouse_left_2",
+      "sixtyseven:creamy_keys/mouse_left_3"
+    ]
+  },
+  "creamy_keys.mouse_right": {
+    "sounds": [
+      "sixtyseven:creamy_keys/mouse_right_1",
+      "sixtyseven:creamy_keys/mouse_right_2",
+      "sixtyseven:creamy_keys/mouse_right_3"
+    ]
+  },
+  "creamy_keys.mouse_middle": {
+    "sounds": [
+      "sixtyseven:creamy_keys/mouse_middle"
+    ]
+  },
+  "creamy_keys.scroll_up": {
+    "sounds": [
+      "sixtyseven:creamy_keys/scroll_up"
+    ]
+  },
+  "creamy_keys.scroll_down": {
+    "sounds": [
+      "sixtyseven:creamy_keys/scroll_down"
+    ]
+  },
+  "emote.confetti_buildup": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/confetti_buildup",
+        "preload": true
+      }
+    ]
+  },
+  "emote.hoppin_dih": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/hoppin_dih",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "emote.take_the_l": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/take_the_l",
+        "stream": true
+      }
+    ]
+  },
+  "emote.twerking": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/twerking",
+        "preload": true
+      }
+    ]
+  },
+  "emote.pulse_pop": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/pulse_pop",
+        "stream": true
+      }
+    ]
+  },
+  "emote.neon_shuffle": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/neon_shuffle",
+        "stream": true
+      }
+    ]
+  },
+  "emote.lush_life": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/lush_life",
+        "preload": true
+      }
+    ]
+  },
+  "emote.passinho_do_jamal": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/passinho_do_jamal",
+        "stream": false,
+        "preload": true
+      }
+    ]
+  },
+  "emote.orange_justice": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/orange_justice",
+        "preload": true
+      }
+    ]
+  },
+  "emote.sidewave": {
+    "sounds": [
+      {
+        "name": "sixtyseven:emotes/sidewave",
+        "stream": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_01": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_02": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_03": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_04": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_05": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_06": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_07": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_08": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_09": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_10": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_11": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.press_12": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/press_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_01": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_02": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_03": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_04": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_05": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_06": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_07": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_08": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_09": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_10": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_11": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.creamy.release_12": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/creamy/release_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_01": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_02": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_03": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_04": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_05": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_06": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_07": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_08": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_09": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_10": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_11": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.press_12": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/press_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_01": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_02": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_03": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_04": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_05": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_06": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_07": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_08": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_09": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_10": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_11": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.clacky.release_12": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/clacky/release_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_01": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_02": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_03": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_04": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_05": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_06": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_07": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_08": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_09": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_10": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_11": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.press_12": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/press_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_01": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_02": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_03": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_04": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_05": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_06": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_07": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_08": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_09": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_10": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_11": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.thocky.release_12": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/thocky/release_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_01": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_02": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_03": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_04": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_05": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_06": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_07": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_08": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_09": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_10": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_11": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.press_12": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/press_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_01": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_01",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_02": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_02",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_03": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_03",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_04": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_04",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_05": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_05",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_06": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_06",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_07": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_07",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_08": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_08",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_09": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_09",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_10": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_10",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_11": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_11",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.honey_creamy.release_12": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/honey_creamy/release_12",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_left_release": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/mouse_left_release",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_right_release": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/mouse_right_release",
+        "preload": true
+      }
+    ]
+  },
+  "creamy_keys.mouse_middle_release": {
+    "sounds": [
+      {
+        "name": "sixtyseven:creamy_keys/mouse_middle_release",
+        "preload": true
+      }
+    ]
+  }
+}
